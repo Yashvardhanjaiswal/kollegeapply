@@ -95,7 +95,7 @@ function initFeesModal() {
         feesError.textContent = '';
 
         try {
-            const response = await fetch('lp2.json');
+            const response = await fetch('data.json');
             if (!response.ok) throw new Error('Failed to load fee data');
             
             const data = await response.json();
@@ -138,7 +138,7 @@ async function loadCourses() {
     const container = document.getElementById('coursesContainer');
     
     try {
-        const response = await fetch('lp2.json');
+        const response = await fetch('data.json');
         const data = await response.json();
         
         if (data.courses && Array.isArray(data.courses)) {
