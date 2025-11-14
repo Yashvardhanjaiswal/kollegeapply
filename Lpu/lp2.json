@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "name": "B.Tech (Computer Science & Engineering)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,60,000",
+        "max": "₹2,20,000"
+      }
+    },
+    {
+      "name": "B.Tech (Electrical Engineering)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,40,000",
+        "max": "₹1,90,000"
+      }
+    },
+    {
+      "name": "B.Tech (Civil Engineering)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,30,000",
+        "max": "₹1,80,000"
+      }
+    },
+    {
+      "name": "MBA",
+      "duration": "2 years",
+      "fee_range": {
+        "min": "₹2,80,000",
+        "max": "₹3,80,000"
+      }
+    },
+    {
+      "name": "BBA",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹1,00,000",
+        "max": "₹1,50,000"
+      }
+    },
+    {
+      "name": "B.Com",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹70,000",
+        "max": "₹1,00,000"
+      }
+    },
+    {
+      "name": "B.Sc (Agriculture)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,20,000",
+        "max": "₹1,60,000"
+      }
+    },
+    {
+      "name": "B.Pharm",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,40,000",
+        "max": "₹1,90,000"
+      }
+    },
+    {
+      "name": "B.Des",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,10,000",
+        "max": "₹1,60,000"
+      }
+    },
+    {
+      "name": "B.Hotel Management",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹90,000",
+        "max": "₹1,40,000"
+      }
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "courses": [
+    {
+      "name": "B.Tech (Computer Science)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,80,000",
+        "max": "₹2,50,000"
+      }
+    },
+    {
+      "name": "B.Tech (Electronics & Communication)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,60,000",
+        "max": "₹2,20,000"
+      }
+    },
+    {
+      "name": "B.Tech (Mechanical Engineering)",
+      "duration": "4 years",
+      "fee_range": {
+        "min": "₹1,50,000",
+        "max": "₹2,00,000"
+      }
+    },
+    {
+      "name": "MBA",
+      "duration": "2 years",
+      "fee_range": {
+        "min": "₹3,50,000",
+        "max": "₹4,50,000"
+      }
+    },
+    {
+      "name": "BBA",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹1,20,000",
+        "max": "₹1,80,000"
+      }
+    },
+    {
+      "name": "B.Com (Hons)",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹80,000",
+        "max": "₹1,20,000"
+      }
+    },
+    {
+      "name": "BCA",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹90,000",
+        "max": "₹1,40,000"
+      }
+    },
+    {
+      "name": "B.Sc (Computer Science)",
+      "duration": "3 years",
+      "fee_range": {
+        "min": "₹70,000",
+        "max": "₹1,10,000"
+      }
+    },
+    {
+      "name": "B.A. LL.B",
+      "duration": "5 years",
+      "fee_range": {
+        "min": "₹1,40,000",
+        "max": "₹2,00,000"
+      }
+    },
+    {
+      "name": "B.Arch",
+      "duration": "5 years",
+      "fee_range": {
+        "min": "₹2,00,000",
+        "max": "₹2,80,000"
+      }
+    }
+  ]
+}
